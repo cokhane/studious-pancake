@@ -1,0 +1,87 @@
+
+
+
+
+
+### GOAL making the loop not reset to 0 
+
+
+how can i SORT with only 1 turn 
+
+1 4 3 6 5 2 
+
+0 1 2 3 4 5 
+
+------ 
+
+compare and swap strategy 
+
+i will have a for loop 
+
+1 4 3 6 5 2 
+
+
+- we can put the skip later for optimization 
+
+
+1 3 4 6 5 2
+
+1 3 4 5 6 2 
+
+1 3 4 5 2 6 
+
+1 3 4 2 5 6 
+
+1 3 2 4 5 6 
+
+1 2 3 4 5 6
+
+--
+
+starting number 
+
+- strting from index 0 
+
+i will have 2 for loop 
+which will compare the next index into another index 
+sample 
+
+if i > i + 1 we will swap values  
+
+if values is swap we will not increament?
+
+i = 0
+
+1 4 3 6 5 2 
+
+i = 1 | swapped 
+
+would be best if the swap continues
+
+swap continue value 
+
+only 5 
+
+1 3 4 5 2 6 
+
+1 3 4 2 5 6 
+
+1 3 2 4 5 6 
+
+1 2 3 4 5 6 
+
+
+
+---- 
+
+maybe it will be faster if i count how many times it swap then break after it finished 
+all the swap
+
+
+
+
+
+
+
+
+
