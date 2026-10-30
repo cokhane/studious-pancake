@@ -1,0 +1,29 @@
+
+the type error you have right is int[] and int 
+
+how to solve this
+
+########
+
+{2, 7, 11, 15}, target 9)
+
+
+i and i +1 = target 
+
+
+########
+
+
+{2, 15  , 11, 7}, target 9)
+
+temp is index 0 
+
+
+
+
+ there should be a follower 
+
+ 
+ 
+
+
