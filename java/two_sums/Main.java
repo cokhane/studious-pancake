@@ -10,13 +10,14 @@ public class Main {
 
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-      // yours — untouched
+    
       int temp = 0;
 
       for( int i = 1; i < nums.length; i++){ 
         
         if( (nums[temp] + nums[i]) == target  ) {
           int[] array_int = new int[]{temp,i};
+          System.out.println(Arrays.toString(array_int));
           return array_int;
         }
 
