@@ -85,3 +85,10 @@ all the swap
 
 
 
+###### linked list mode 
+
+
+
+1 4 3 6 5 2 
+
+1 
